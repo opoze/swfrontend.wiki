@@ -7,6 +7,7 @@ Sistema testado no navegador Google Chrome.
 Conforme pedido o sistem vem com um usuário cadastrado, do tipo Administrador
   - Usuário: admin@gmail.com
   - Senha: admin
+
 Para acessar o sistema é necessário rodar o servidor PHP(1) e Angular(2)
 
 A tarefa foi dividida em duas partes: FrontEnd e API.
