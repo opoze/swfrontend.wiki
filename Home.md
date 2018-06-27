@@ -12,8 +12,8 @@ Para acessar o sistema é necessário rodar o servidor PHP(1) e Angular(2)
 A tarefa foi dividida em duas partes: FrontEnd e API.
 Ambos estão disponíveis no GitHUb.
 
-  -FrontEnd Angular:   https://github.com/opoze/swfrontend.git
-  -API PHP:            https://github.com/opoze/swapi.git
+* FrontEnd Angular:   https://github.com/opoze/swfrontend.git
+* API PHP:            https://github.com/opoze/swapi.git
 
 
 (1) API: PHP (Procedimentos)
